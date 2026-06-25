@@ -1,0 +1,92 @@
+# Android Update Blocker - Hosts File
+# Chặn các server OTA update của Android và các nhà sản xuất
+# Module này ghi đè /system/etc/hosts một cách systemless qua Magisk
+
+127.0.0.1 localhost
+
+# ============================================================
+# Google / AOSP OTA Servers
+# ============================================================
+0.0.0.0 ota.google.com
+0.0.0.0 ota-cache1.google.com
+0.0.0.0 ota-cache2.google.com
+0.0.0.0 ota.googleapis.com
+0.0.0.0 android.googleapis.com
+0.0.0.0 androidota.googleapis.com
+0.0.0.0 dl.google.com
+0.0.0.0 dl-ssl.google.com
+0.0.0.0 android.clients.google.com
+0.0.0.0 checkin.android.com
+0.0.0.0 checkin.googlezip.net
+0.0.0.0 android.clients.google.com
+0.0.0.0 update.googleapis.com
+0.0.0.0 storage.googleapis.com
+
+# ============================================================
+# Samsung OTA Servers (FOTA / Kies)
+# ============================================================
+0.0.0.0 fota.samsungmobile.com
+0.0.0.0 fota2.samsungmobile.com
+0.0.0.0 fota.samsung.com
+0.0.0.0 gscs-b2c.samsungmobile.com
+0.0.0.0 otas.samsungmobile.com
+0.0.0.0 samsungota.com
+
+# ============================================================
+# Xiaomi / MIUI OTA Servers
+# ============================================================
+0.0.0.0 update.miui.com
+0.0.0.0 bigota.d.miui.com
+0.0.0.0 cdnorg.d.miui.com
+0.0.0.0 t3.d.miui.com
+0.0.0.0 t1.d.miui.com
+0.0.0.0 t2.d.miui.com
+0.0.0.0 bkt-sgp-cros-intl.intl.oss-ap-southeast-1.aliyuncs.com
+
+# ============================================================
+# OnePlus / OxygenOS OTA Servers
+# ============================================================
+0.0.0.0 otag.coloros.com
+0.0.0.0 ota.coloros.com
+0.0.0.0 ota.coloros.cn
+0.0.0.0 openota.oneplus.com
+0.0.0.0 globalota.oneplus.com
+
+# ============================================================
+# OPPO / ColorOS OTA Servers
+# ============================================================
+0.0.0.0 gauss-ota.coloros.com
+0.0.0.0 ota.coloros.com
+
+# ============================================================
+# Vivo OTA Servers
+# ============================================================
+0.0.0.0 ota.vivo.com.cn
+0.0.0.0 firmware.vivo.com.cn
+
+# ============================================================
+# Realme OTA Servers
+# ============================================================
+0.0.0.0 otas.szc.net
+0.0.0.0 gauss-ota.realme.com
+
+# ============================================================
+# Huawei / Honor OTA Servers
+# ============================================================
+0.0.0.0 update.hicloud.com
+0.0.0.0 update.dbankcloud.com
+0.0.0.0 hwota.dbankcloud.com
+
+# ============================================================
+# Nokia OTA Servers
+# ============================================================
+0.0.0.0 fota.svc.ui.com
+0.0.0.0 hmdglobal-fota.s3.amazonaws.com
+
+# ============================================================
+# Sony OTA Servers
+# ============================================================
+0.0.0.0 fota.sonyericsson.com
+0.0.0.0 fota2.sonyericsson.com
+0.0.0.0 fen.sonyericsson.com
+0.0.0.0 fen2.sonyericsson.com

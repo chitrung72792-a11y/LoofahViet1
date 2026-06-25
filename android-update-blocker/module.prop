@@ -1,0 +1,7 @@
+id=android-update-blocker
+name=Android Update Blocker
+version=v1.0
+versionCode=1
+author=LoofahViet
+description=Blocks Android OTA system updates to prevent unwanted upgrades. Disables update services and blocks update servers.
+minMagisk=20400
