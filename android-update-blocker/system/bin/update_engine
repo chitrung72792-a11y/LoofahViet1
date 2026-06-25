@@ -1,0 +1,4 @@
+#!/system/bin/sh
+# Stub: update_engine bị vô hiệu hoá bởi Android Update Blocker (Magisk)
+# Binary gốc đã bị thay thế systemless. Update sẽ không bao giờ được thực thi.
+exit 0

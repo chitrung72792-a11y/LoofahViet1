@@ -1,0 +1,12 @@
+# Android Update Blocker - System Props
+# Magisk áp dụng file này TRƯỚC khi Android boot, đảm bảo các prop được set sớm nhất.
+
+# Tắt A/B update UI trong Settings (ẩn "System Update" trên Pixel / A/B devices)
+ro.build.ab_update=false
+
+# Prop tắt OTA (nhiều ROM kiểm tra prop này)
+ro.ota.disable=true
+persist.sys.ota.disable=true
+
+# Không tự động check update
+ro.config.ota=false

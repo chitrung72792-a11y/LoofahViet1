@@ -1,16 +1,21 @@
 #!/sbin/sh
 
 ###############################################################
-# Android Update Blocker - Post FS Data Script
-# Chạy sớm trong quá trình boot (trước khi mount data)
+# Android Update Blocker v2.0 - Post FS Data
+# Chạy rất sớm trong quá trình boot.
+# Đây là nơi đảm bảo props được set trước khi system đọc chúng.
 ###############################################################
 
 MODDIR=${0%/*}
 
-# Chặn update bằng cách override build props sớm nhất có thể
-# resetprop chạy được ở giai đoạn này vì Magisk đã load
-resetprop ro.ota.package ""
-resetprop ro.ota.version ""
+# Set props tắt A/B update ngay từ đầu boot
+# system.prop đã được Magisk xử lý trước file này,
+# nhưng ta set thêm ở đây để chắc chắn.
+resetprop ro.build.ab_update false
+resetprop ro.ota.disable true
+resetprop persist.sys.ota.disable true
+resetprop ro.config.ota false
 
-# Một số ROM dùng prop này để kiểm tra update
-resetprop persist.sys.ota.disable 1
+# Stop update_engine service nếu init đã start nó
+stop update_engine 2>/dev/null
+stop update_verifier 2>/dev/null

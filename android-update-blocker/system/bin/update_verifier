@@ -1,0 +1,3 @@
+#!/system/bin/sh
+# Stub: update_verifier bị vô hiệu hoá bởi Android Update Blocker (Magisk)
+exit 0
